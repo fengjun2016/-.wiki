@@ -1,1 +1,2 @@
-Welcome to the - wiki!
+
+                                             Hello Fighting For Future
