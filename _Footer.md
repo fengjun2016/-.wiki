@@ -1,1 +1,1 @@
-Learn Share Happy 
+待到秋来九月八，我花开后百花杀。
