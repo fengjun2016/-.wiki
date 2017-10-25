@@ -1,5 +1,5 @@
 * #ReflectionFunction($funcname)
-
+* 类似的使用还有 ReflectionClass($classname)  通过一个类名的反射 从而实例化得到这个类的实例 用于操作
 * $f = new \ReflectionFunction($func);
 * $start = $f->getSatrtLine();
 * $end   = $f->getEndLine();
