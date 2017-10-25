@@ -1,4 +1,4 @@
-#ReflectionFunction($funcname)#
+#ReflectionFunction($funcname)
 
 $f = new \ReflectionFunction($func);
 $start = $f->getSatrtLine();
