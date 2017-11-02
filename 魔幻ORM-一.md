@@ -1,4 +1,5 @@
-`<?php
+`
+<?php
 
 class orm
 {
@@ -36,4 +37,5 @@ class orm
 }
 
 $orm = new orm();
-echo $orm->select("uid", "uname", "uage")->from("users")->select("upwd")->select("usex");`
+echo $orm->select("uid", "uname", "uage")->from("users")->select("upwd")->select("usex");
+`
