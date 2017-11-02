@@ -38,4 +38,5 @@ class orm
 
 $orm = new orm();
 echo $orm->select("uid", "uname", "uage")->from("users")->select("upwd")->select("usex");
+
 `
