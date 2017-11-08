@@ -24,3 +24,7 @@
 * 还有的说PHP-CGI是PHP自带的FastCGI管理器，那这样的话干吗又弄个php-fpm出
 
 * 不对。php-cgi只是解释PHP脚本的程序而已。
+
+
+* 本人最后总结理解就是 fastcgi 是一个提高php-cgi进程工作性能的协议,而php-fpm刚好实现了fastcgi协议 从而能够提高php响应请求的速度 
+* Fastcgi会先启一个master，解析配置文件，初始化执行环境，然后再启动多个worker。当请求过来时，master会传递给一个worker，然后立即可以接受下一个请求。这样就避免了重复的劳动，效率自然是高。而且当worker不够用时，master可以根据配置预先启动几个worker等着；当然空闲worker太多时，也会停掉一些，这样就提高了性能，也节约了资源
